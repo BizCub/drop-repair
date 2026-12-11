@@ -1,4 +1,4 @@
-package io.github.bizcub.dropRepair.platform;
+package io.github.bizcub.dropRepair.forge;
 
 import io.github.bizcub.dropRepair.DropRepair;
 import net.minecraft.server.level.ServerLevel;

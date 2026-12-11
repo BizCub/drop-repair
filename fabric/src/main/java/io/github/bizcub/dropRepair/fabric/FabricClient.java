@@ -1,4 +1,4 @@
-package io.github.bizcub.dropRepair.platform;
+package io.github.bizcub.dropRepair.fabric;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;

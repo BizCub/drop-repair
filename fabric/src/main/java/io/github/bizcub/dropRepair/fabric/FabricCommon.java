@@ -1,4 +1,4 @@
-package io.github.bizcub.dropRepair.platform;
+package io.github.bizcub.dropRepair.fabric;
 
 import io.github.bizcub.dropRepair.DropRepair;
 import net.fabricmc.api.ModInitializer;

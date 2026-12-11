@@ -1,4 +1,4 @@
-package io.github.bizcub.dropRepair.platform;
+package io.github.bizcub.dropRepair.neoforge;
 
 import io.github.bizcub.dropRepair.DropRepair;
 import io.github.bizcub.dropRepair.config.ConfigHelperClient;
